@@ -26,6 +26,10 @@ dev = ["pytest>=7"]
 [project.scripts]
 alamat = "alamat.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/Aphriellart/alamat-id"
+Issues = "https://github.com/Aphriellart/alamat-id/issues"
+
 [tool.hatch.version]
 path = "src/alamat/__init__.py"
 
