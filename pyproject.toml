@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Parse & normalisasi alamat Indonesia: jalan, RT/RW, kelurahan, kecamatan, kota/kabupaten, provinsi, kode pos + kode wilayah Kemendagri."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "alamat-id contributors" }]
 keywords = ["alamat", "address", "indonesia", "geocoding", "address parser", "kemendagri", "wilayah", "kode pos"]
 classifiers = [
