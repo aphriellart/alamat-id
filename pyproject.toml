@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "alamat-id"
+dynamic = ["version"]
+description = "Parse & normalisasi alamat Indonesia: jalan, RT/RW, kelurahan, kecamatan, kota/kabupaten, provinsi, kode pos + kode wilayah Kemendagri."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "alamat-id contributors" }]
+keywords = ["alamat", "address", "indonesia", "geocoding", "address parser", "kemendagri", "wilayah", "kode pos"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Natural Language :: Indonesian",
+  "Topic :: Text Processing :: Linguistic",
+  "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["rapidfuzz>=3"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+alamat = "alamat.cli:main"
+
+[tool.hatch.version]
+path = "src/alamat/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/alamat"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
